@@ -115,3 +115,7 @@ Alfred は無料で使える高機能なランチャーアプリです。
 参考になりそうな記事を載せておきますので参考にインストールしておく事をオススメします。
 
 - [Alfredの 設定 & Tips メモ](https://qiita.com/pawjun/items/f45f8980ac9941c893c5)
+
+## GoogleChrome（Webブラウザ）
+
+[Chrome DevTools](https://saruwakakun.com/html-css/basic/chrome-dev-tool) の使い勝手やPluginの豊富さ、情報量等あらゆる面で他のブラウザを上回っているので Web開発では GoogleChromeを使う事を推奨します。
